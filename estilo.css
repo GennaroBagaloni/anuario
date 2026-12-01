@@ -241,6 +241,9 @@ body {
 .tab-content.active {
   display: block;
 }
+.tab-content img{
+    width:500px;
+}
 
 @keyframes fadeIn {
   from { opacity: 0; }
