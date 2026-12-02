@@ -24,7 +24,7 @@ body {
     font-family: "Irish Grover", cursive;
     position: relative;
     height: 350px;
-    background-image: url('recursos/fotos/fondo_portada1.jpg');
+    background-image: url('recursos/fotos/banner.png');
     border-radius:10px 10px 0 0;
     background-attachment: fixed;
     background-position: center;
@@ -78,7 +78,7 @@ body {
   }
   
   .intereses h2 {
-    color: #1976d2;
+    color: #c71010;
   }
   
   .intereses ul {
@@ -100,7 +100,7 @@ body {
   /* --- BOTÓN VOLVER --- */
   .volver {
     display: inline-block;
-    background-color:  #1976d2;
+    background-color:  #2c8b00;
     color: white;
     padding: 10px 20px;
     border-radius: 10px;
@@ -145,7 +145,7 @@ body {
   }
   
   .preguntas h2 {
-    color: #1976d2;
+    color: #fcf700;
     text-align: center;
     margin-bottom: 20px;
   }
@@ -157,7 +157,7 @@ body {
   
   .acordeon-btn {
     width: 100%;
-    background: #1976d2;
+    background:#2c8b00;
     color: white;
     cursor: pointer;
     padding: 15px;
@@ -249,4 +249,7 @@ body {
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
+}
+img{
+  display: block; margin: 0 auto;
 }
