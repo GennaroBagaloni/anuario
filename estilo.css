@@ -145,7 +145,7 @@ body {
   }
   
   .preguntas h2 {
-    color: #fcf700;
+    color: #c71010;
     text-align: center;
     margin-bottom: 20px;
   }
@@ -225,7 +225,7 @@ body {
 }
 
 .tab-btn.active {
-  background-color: #333; /* Cambia este color por el principal de tu anuario */
+  background-color: #c71010; /* Cambia este color por el principal de tu anuario */
   color: #fff;
 }
 
